@@ -1,6 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img src="images/logo-light.svg" alt="" width="96" align="right">
+</picture>
+
 # Roles for Agent Clockwork
 
-Specialists for the crew of Agent Clockwork (`cwk`). The program itself brings an architect, a developer, a reviewer, an integrator and a few more. Here are those who know one trade well.
+Specialists for the crew of [Agent Clockwork](https://github.com/Vasencheg/agent-clockwork) (`cwk`). The program itself brings an architect, a developer, a reviewer, an integrator and a few more. Here are those who know one trade well.
 
 | Folder | For | Roles |
 | :--- | :--- | :--- |
