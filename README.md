@@ -14,7 +14,7 @@ The `README.txt` in each folder says what each role does, and what it leaves to 
 In your project:
 
 ```sh
-cwk role install --from <address of this repository> --folder embedded/yocto
+cwk role install --from https://github.com/Vasencheg/agent-clockwork-roles.git --folder embedded/yocto
 ```
 
 It takes all roles of that folder. For one role, name it instead: `--id esp32-app`. If you have a copy of this repository on your machine, its folder does as well as the address.
