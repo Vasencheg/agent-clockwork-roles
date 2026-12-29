@@ -30,14 +30,14 @@ it as your project needs it. To take a newer one later, add `--replace`.
 A role is one Markdown file with a JSON header, named after the role. Keep it free of anything that
 is true for one machine or one company only: paths, addresses, serial numbers, names.
 
-Describe it in the `README.txt` of its folder, then run
+Describe it in the `README.txt` of its folder. Before you commit it, install it into a project of
+yours, with `--replace` if it is there already:
 
 ```sh
-./check.sh
+cwk role install --from <this folder> --folder embedded/yocto
 ```
 
-It needs `cwk` and `git`, and works in a temporary folder. It says whether every role can be used
-with the `cwk` that you have, and whether every role is described.
+If something in the role is wrong, `cwk` says what, and takes nothing.
 
 ## Licence
 
