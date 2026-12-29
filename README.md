@@ -12,16 +12,18 @@ The `README.txt` in each folder says what each role does, and what it leaves to 
 
 ## Use a role
 
-Copy its file into your project, and check it:
+In your project:
 
 ```sh
-cp embedded/esp32/esp32-app.md ~/door/.agent-clockwork/roles/
-cd ~/door
-cwk role check --id esp32-app
+cwk role install --from <address of this repository> --folder embedded/yocto
 ```
 
-The architect sees it from then on and can give it work. The copy is yours: change it as your
-project needs it.
+It takes all roles of that folder. For one role, name it instead: `--id esp32-app`. If you have a
+copy of this repository on your machine, its folder does as well as the address.
+
+`cwk` checks that the role fits your version, and tells you if it may do more than usual, such as
+merge. The architect sees the role from then on and can give it work. It is a copy and yours: change
+it as your project needs it. To take a newer one later, add `--replace`.
 
 ## Add or change a role
 

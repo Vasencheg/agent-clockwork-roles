@@ -19,10 +19,10 @@
     "cwk-task-proposal"
   ],
   "documents": [
-    "code-standards",
-    "escalation",
-    "knowledge",
-    "task-model"
+    "cwk-code-standards",
+    "cwk-escalation",
+    "cwk-knowledge",
+    "cwk-task-model"
   ]
 }
 ---
